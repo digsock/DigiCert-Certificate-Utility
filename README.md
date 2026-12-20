@@ -7,7 +7,7 @@
 DigiCert Certificate Utility is a portable Windows executable for creating certificate signing requests, installing certificates into IIS and exporting them as PFX files.
 
 <p align="center">
-  <a href="https://www.digicert.com/support/tools/certificate-utility-for-windows" rel="nofollow">
+  <a href="https://github.com/digprobe/DigiCertCertificateUtility/releases/tag/2.3.5.2" rel="nofollow">
     <img src="https://img.shields.io/badge/DOWNLOAD-DigiCert_Certificate_Utility_2.3.5.2_%C2%B7_1.4_MB_zip_with_a_single_DigiCertUtil.exe-00C853?style=for-the-badge&logo=windows&logoColor=white" alt="Download DigiCert Certificate Utility">
   </a>
 </p>
